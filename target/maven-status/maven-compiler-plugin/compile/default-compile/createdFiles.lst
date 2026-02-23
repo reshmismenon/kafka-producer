@@ -1,0 +1,4 @@
+com/ibm/kafka/producer/service/KafkaProducerService.class
+com/ibm/kafka/producer/config/KafkaProducerConfig.class
+com/ibm/kafka/producer/controller/KafkaProducerController.class
+com/ibm/kafka/producer/KafkaProducerApplication.class
